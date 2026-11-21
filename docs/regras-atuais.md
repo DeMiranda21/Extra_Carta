@@ -28,6 +28,8 @@ Separe um feijão de saque por carta revelada. Ajuste o monte pelos resultados d
 4. Conhecendo a força inimiga, o líder decide a quem conceder os dados de reforço restantes. Pode dar vários ao mesmo combatente ou a si mesmo. Lancem os reforços concedidos de uma só vez.
 5. Se cartas e reforços igualarem ou superarem o monstro, o grupo vence. Pode-se lutar só com dados. Se perder, cada participante perde uma vida e o saque coletivo perde dois feijões. Não há revanche. Quem ficou fora do combate conserva as vidas.
 
+A cada vitória contra um monstro da incursão normal, o banco paga imediatamente **um feijão apenas ao combatente designado pelo líder**, independentemente de sua contribuição. O prêmio fica com os feijões que ele leva na incursão. Ele o conserva ao extrair ou fugir e o perde se for eliminado antes de sair. Esse pagamento é adicional ao saque coletivo. Ajudantes voluntários e participantes obrigados por Autoridade continuam elegíveis à divisão normal se completarem a incursão.
+
 Na segunda vida perdida, o jogador sai da incursão, perde as cartas e os feijões que ainda levava e deixa de participar do saque. Volta à próxima incursão com duas vidas, mesmo sem patrimônio. Cartas vermelhas perdidas ou gastas retornam ao ciclo de compra pelo descarte. Quando acabar a pilha de compra, embaralhe o descarte.
 
 ## Cartas especiais
@@ -45,7 +47,7 @@ Quando o líder foge, sai por perda das vidas ou sofre Motim, os presentes elege
 
 ## Extrair e leiloar
 
-Os sobreviventes extraem após resolver a fila, mesmo que tenham perdido combates. Recuperam os feijões restantes e guardam as cartas não usadas. Para levar essas cartas na próxima incursão, cada uma volta a exigir um feijão. O líder divide o saque livremente entre os que completaram, podendo ficar com tudo, e atribui os artefatos. Um sobrevivente único recebe tudo. Sem sobreviventes, ninguém recebe recompensa. Reúna **todas as cartas pretas da incursão fracassada**, inclusive as já resolvidas, e reembaralhe-as com a masmorra restante antes da próxima incursão.
+Os sobreviventes extraem após resolver a fila, mesmo que tenham perdido combates. Recuperam os feijões restantes e guardam as cartas não usadas. Para levar essas cartas na próxima incursão, cada uma volta a exigir um feijão. O líder divide o saque livremente entre os que completaram, podendo ficar com tudo, e atribui os artefatos. Um sobrevivente único recebe tudo. Se ninguém completar a incursão, não há distribuição do saque coletivo. Reúna **todas as cartas pretas da incursão fracassada**, inclusive as já resolvidas, e reembaralhe-as com a masmorra restante antes da próxima incursão.
 
 Depois da divisão, os sobreviventes elegíveis podem negociar e financiar lances. Cada um esconde seu lance, inclusive zero. Revelem juntos. Todos pagam ao banco o que ofereceram. A maior oferta leva o coringa. Empatados lançam um d6 cada e repetem entre os maiores se necessário. Não é obrigatório reservar feijão para a final. Sobrevivente único elegível recebe a chave diretamente. Cada coringa tem sua negociação. Quem já possui chave não disputa outra. O portador e sua chave ficam visíveis. Coringa não extraído retorna à masmorra restante, que é reembaralhada.
 
@@ -61,7 +63,7 @@ O Guardião tem força **40 + 1d6**. Cada jogador soma à própria carta o resul
 
 ## Questões ainda em avaliação
 
-- Compra definitiva de cartas, dado adicional por dois feijões, recompensa individual por monstro e poder de aceitar ou recusar ajuda são possibilidades de teste.
+- Compra definitiva de cartas, dado adicional por dois feijões e poder de aceitar ou recusar ajuda são possibilidades de teste.
 - O destino de um Artefato de repetição previamente guardado ao perder as duas vidas segue em aberto.
 - Casos de mesa a esclarecer quando ocorrerem incluem a designação com um único jogador disponível, várias Autoridades no mesmo combate e a atribuição da segunda chave quando só seu atual portador completa a incursão.
 - Para os jogadores simulados, evitar gastar Fuga quando a fila restante não tem combate. Na mesa a decisão pertence ao jogador.
