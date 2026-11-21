@@ -2,7 +2,7 @@ const crypto = require('node:crypto');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
 
-const revision = '70fff15a000904a3489dd49a4397d6fb67fb1db2';
+const revision = '4d1afb66454f9fa14bb26916973079df1fbb0b1b';
 const faces = ['A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'J', 'Q', 'K'];
 const ordinary = ['♣', '♦', '♥', '♠'].flatMap(suit => faces.map(face => face + suit));
 const jokers = ['Coringa 1', 'Coringa 2'];
@@ -525,6 +525,9 @@ class Game {
       }
     }
     if (win) {
+      required.inside += 1;
+      this.ledger.in += 1;
+      this.event('premio_designado', {player: required.id, amount: 1});
       this.event('resultado_combate', {win, monster: card, strength: enemy, attack: raw + sum(supports)});
       return;
     }
