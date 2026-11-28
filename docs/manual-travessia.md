@@ -62,7 +62,7 @@ O Guardião lança **40 + um dado**. Cada jogador soma sua carta de ataque a um 
 
 ## 9. Atravessem a saída
 
-Virem **uma só carta preta** para a mesa inteira. A, J, Q, K ou coringa indicam caminho livre: quem abriu a porta vence imediatamente.
+Virem **uma só carta preta** para a mesa inteira. Se o baralho preto estiver vazio, embaralhem as cartas comuns do descarte preto e revelem a primeira como saída. A, J, Q, K ou coringa indicam caminho livre: quem abriu a porta vence imediatamente.
 
 Se sair um **monstro**, rolem por ele **uma única vez**. Do 2 ao 7, sua força é o valor da carta mais um dado. Do 8 ao 10, é o valor mais a soma de dois dados. Deixem o resultado à vista.
 
