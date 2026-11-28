@@ -61,6 +61,10 @@ Todos os jogadores ainda na partida lutam, inclusive quem saiu da incursão ante
 
 O Guardião tem força **40 + 1d6**. Cada jogador soma à própria carta o resultado de um d6. O único portador que levou a chave lança dois d6 e usa o maior. Se o total da equipe for inferior à força do Guardião, todos perdem. Se igualar ou superar, vence quem tiver a maior contribuição individual. Empate individual é decidido por d6 entre os empatados. Esta condição individual está aprovada para uso e continua em avaliação de design.
 
+## Variante em teste — A Travessia
+
+Para testar a nova condição de vitória, use três chaves, gaste uma por tentativa e prepare até duas cartas por jogador. Vencer o Guardião revela uma carta de saída comum. Contra um monstro, role sua força uma vez segundo a faixa normal. Começando por quem abriu a porta, cada jogador tenta atravessar com a carta reservada e um d6. O primeiro a igualar ou superar a força vence. Uma especial ou coringa dá vitória imediata ao portador que abriu. Uma tentativa fracassada permite nova incursão enquanto houver chave disponível ou por encontrar. [Manual de mesa da Travessia, com a sequência completa](manual-travessia.md).
+
 ## Questões ainda em avaliação
 
 - Compra definitiva de cartas, dado adicional por dois feijões e poder de aceitar ou recusar ajuda são possibilidades de teste.
