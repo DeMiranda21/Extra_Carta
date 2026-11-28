@@ -64,7 +64,7 @@ O Guardião lança **40 + um dado**. Cada jogador soma sua carta de ataque a um 
 
 Virem **uma só carta preta** para a mesa inteira. Se o baralho preto estiver vazio, embaralhem as cartas comuns do descarte preto e revelem a primeira como saída. A, J, Q, K ou coringa indicam caminho livre: quem abriu a porta vence imediatamente.
 
-Se sair um **monstro**, rolem por ele **uma única vez**. Do 2 ao 7, sua força é o valor da carta mais um dado. Do 8 ao 10, é o valor mais a soma de dois dados. Deixem o resultado à vista.
+Se sair um **monstro**, rolem por ele **uma única vez**. Na saída, todo monstro de 2 a 10 soma o valor da carta a **um único dado**. Deixem o resultado à vista.
 
 Quem abriu a porta tenta primeiro. Soma **sua carta reservada + um dado**, ou lança só o dado se estiver sem reserva. Se igualar ou superar a força do monstro, atravessa e vence a partida. Se falhar, o próximo em sentido horário tenta contra a mesma força. Cada jogador tem uma tentativa. Na saída, até o portador lança só um dado.
 
