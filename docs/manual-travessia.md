@@ -56,9 +56,11 @@ Todos participam da tentativa, inclusive quem saiu da incursão anterior. Começ
 
 ## 8. Derrotem o Guardião juntos
 
-O Guardião lança **40 + um dado**. Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou artefatos.
+Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou artefatos.
 
-**O grupo ficou abaixo do Guardião?** A tentativa termina. **Igualou ou superou?** Abram a saída.
+**Derrota:** se a soma do grupo ficar abaixo da força do Guardião, descartem as cartas de ataque e **todas as cartas reservadas para a saída**. A tentativa termina aqui. As cartas que ficaram fora da raid continuam guardadas.
+
+**Vitória:** se o grupo igualar ou superar a força do Guardião, descartem as cartas de ataque e mantenham as reservadas para a travessia. Revelem a saída.
 
 ## 9. Atravessem a saída
 
