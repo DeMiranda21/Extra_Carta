@@ -63,7 +63,7 @@ O Guardião tem força **40 + 1d6**. Cada jogador soma à própria carta o resul
 
 ## Variante em teste — A Travessia
 
-Para testar a nova condição de vitória, use três chaves, gaste uma por tentativa e prepare até duas cartas por jogador. Vencer o Guardião revela uma carta de saída comum. Contra um monstro, role sua força uma vez segundo a faixa normal. Começando por quem abriu a porta, cada jogador tenta atravessar com a carta reservada e um d6. O primeiro a igualar ou superar a força vence. Uma especial ou coringa dá vitória imediata ao portador que abriu. Uma tentativa fracassada permite nova incursão enquanto houver chave disponível ou por encontrar. [Manual de mesa da Travessia, com a sequência completa](manual-travessia.md).
+Para testar a nova condição de vitória, use três chaves, gaste uma por tentativa e prepare até duas cartas por jogador. Vencer o Guardião revela uma carta de saída comum. Se o baralho preto estiver vazio, embaralhem as cartas comuns do descarte preto e revelem a primeira como saída. Contra um monstro, role sua força uma vez segundo a faixa normal. Começando por quem abriu a porta, cada jogador tenta atravessar com a carta reservada e um d6. O primeiro a igualar ou superar a força vence. Uma especial ou coringa dá vitória imediata ao portador que abriu. Uma tentativa fracassada permite nova incursão enquanto houver chave disponível ou por encontrar. [Manual de mesa da Travessia, com a sequência completa](manual-travessia.md).
 
 ## Questões ainda em avaliação
 
