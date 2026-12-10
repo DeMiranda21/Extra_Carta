@@ -1,6 +1,6 @@
 # Masmorras e Diplomatas — Auditoria da Travessia
 
-Este lote reproduz as cartas anteriores à revisão de Voto de Confiança, Salvo-Conduto, Patrulha e Oráculo. Consulte as [regras oficiais](../docs/regras-atuais.md) para jogar na mesa.
+Este lote reproduz as cartas anteriores à revisão de Altar, Voto de Confiança, Salvo-Conduto, Patrulha e Oráculo. Consulte as [regras oficiais](../docs/regras-atuais.md) para jogar na mesa.
 
 O simulador usado no lote usa três chaves, Guardião 38 + 1d6, perda das reservas em caso de derrota e um d6 para qualquer monstro da saída. Os eventos do relatório incluem cartas privadas para conferência posterior à partida.
 

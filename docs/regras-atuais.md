@@ -39,7 +39,7 @@ Cada carta vermelha é ativada individualmente e consumida no uso.
 | Carta | Vermelha — jogadores | Preta — masmorra |
 |---|---|---|
 | A | **Voto de Confiança.** Antes da votação ordinária, outro jogador pode descartar o Ás para manter o líder por mais uma incursão. Na seguinte, a votação é obrigatória. | **Tesouro.** Acrescenta imediatamente dois feijões ao saque, além do feijão-base dessa carta. Depois de resolver o efeito, descarte o A. |
-| J | **Fuga.** Durante a exploração ou entre combates, o jogador pode sair com seus feijões e cartas restantes. Abre mão do saque, dos Oráculos e do leilão daquela incursão. | **Altar.** Qualquer jogador pode oferecer um feijão próprio. Se ninguém pagar, retire dois do saque. |
+| J | **Fuga.** Durante a exploração ou entre combates, o jogador pode sair com seus feijões e cartas restantes. Abre mão do saque, dos Oráculos e do leilão daquela incursão. | **Altar.** Participam os presentes com pelo menos um feijão disponível. Após negociar, cada um esconde zero ou um feijão e todos abrem as mãos juntos. Se todos oferecerem, o banco recebe as ofertas. Se apenas um abrir a mão vazia, ele recebe todas as ofertas. Em ambos os casos, o saque fica intacto. Se dois ou mais abrirem a mão vazia, o banco recebe as ofertas e o saque perde dois feijões (mínimo zero). Com menos de dois aptos, alguém presente pode pagar um feijão ao banco. Se ninguém pagar, o saque perde dois (mínimo zero). |
 | Q | **Salvo-Conduto.** Quando o líder designar o combatente, descarte esta carta para dispensar outro jogador que tenha sido designado. O líder escolhe outra pessoa elegível. Só pode ser usada se houver substituto. | **Patrulha.** Vocês ouvem passos. Pelo resto da incursão, comuniquem-se apenas por gestos. As cartas continuam valendo. Outra Patrulha mantém o mesmo efeito. |
 | K | **Motim.** Durante a exploração ou entre combates, destitui o líder e provoca eleição aberta imediata. Cabe um Motim por incursão, inclusive nas iniciadas por Voto de Confiança. O destituído vota, mas não concorre naquela eleição. | **Oráculo.** Na extração, o líder entrega a carta a um sobrevivente. Durante a exploração, antes de o líder decidir se revela outro par, o dono pode descartá-la para olhar em segredo as duas próximas cartas pretas (ou a única restante). Devolva-as na mesma ordem. O dono decide o que contar. |
 
@@ -78,8 +78,6 @@ Quem abriu a porta tenta primeiro. Soma **sua carta reservada + um dado**, ou la
 **Se a tentativa fracassar**, seja no Guardião ou na saída, a chave usada e as cartas gastas são descartadas. Se houver outra chave em mãos ou ainda por encontrar, a partida continua. Cada nova tentativa exige derrotar o Guardião novamente. Quando nenhuma chave puder abrir outra tentativa, todos perdem.
 
 ## Questões ainda em avaliação
-
-- Altar em revisão: cada participante esconde zero ou um feijão e todos revelam juntos. Se todos oferecerem, as ofertas vão ao banco. Se exatamente um não oferecer, ele recebe as ofertas. O resultado quando duas ou mais mãos estão vazias e a participação de quem está sem feijões ainda precisam de definição. Até lá, use o efeito da tabela.
 
 - Compra definitiva de cartas, dado adicional por dois feijões e poder de aceitar ou recusar ajuda são possibilidades de teste.
 - O destino de um Oráculo previamente guardado ao perder as duas vidas segue em aberto.
