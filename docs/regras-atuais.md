@@ -1,10 +1,10 @@
-# Masmorras e Diplomatas — Regras atuais do protótipo
+# Masmorras e Diplomatas — Regras oficiais
 
-Versão consolidada após os testes de novembro de 2026. Referência para quatro jogadores. A preparação e o confronto final descritos no corpo do texto são os da [versão-base](manual-de-mesa.md). Para os testes com três chaves, consultem o [manual da Travessia](manual-travessia.md).
+Jogo de exploração e negociação para quatro jogadores. Para ensinar a partida em ordem, use o [manual de mesa](manual-de-mesa.md).
 
 ## Preparar a mesa
 
-Cada jogador começa com dez feijões. Use dois baralhos comuns distinguíveis, dados de seis faces, papel e caneta. O vermelho tem 52 cartas de jogadores. Embaralhe os dois coringas com todas as 52 cartas do baralho preto da masmorra. Cartas 2–10 têm força numérica. As demais têm os efeitos indicados abaixo. Não há combate direto entre jogadores.
+Cada jogador começa com dez feijões. Use dois baralhos comuns distinguíveis, dados de seis faces, papel e caneta. O vermelho tem 52 cartas de jogadores. Embaralhe os três coringas com todas as 52 cartas do baralho preto da masmorra. Cartas 2–10 têm força numérica. As demais têm os efeitos indicados abaixo. Não há combate direto entre jogadores.
 
 ## Eleger o líder e preparar a incursão
 
@@ -51,19 +51,31 @@ Os sobreviventes extraem após resolver a fila, mesmo que tenham perdido combate
 
 Depois da divisão, os sobreviventes elegíveis podem negociar e financiar lances. Cada um esconde seu lance, inclusive zero. Revelem juntos. Todos pagam ao banco o que ofereceram. A maior oferta leva o coringa. Empatados lançam um d6 cada e repetem entre os maiores se necessário. Não é obrigatório reservar feijão para a final. Sobrevivente único elegível recebe a chave diretamente. Cada coringa tem sua negociação. Quem já possui chave não disputa outra. O portador e sua chave ficam visíveis. Coringa não extraído retorna à masmorra restante, que é reembaralhada.
 
-## Versão-base — Abrir a porta e enfrentar o Guardião
+## Abrir a porta e preparar até duas cartas
 
-O primeiro portador pode abrir a porta ou guardar a chave para se preparar em incursões futuras. Quem adquire a segunda chave já decide se quer abrir. A preparação ocorre em turnos, começando pelo último líder e seguindo em sentido horário. Quando apenas um portador quer abrir, ele leva o coringa. Quando ambos querem, cada um lança **um d6**. O maior resultado leva a chave. **Só um coringa entra na incursão do Guardião.**
+Quem possui um coringa pode esperar outra incursão ou gastá-lo para abrir a porta. Se vários portadores quiserem abrir ao mesmo tempo, cada um lança um dado. Quem tirar o maior abre e gasta sua chave. As demais continuam com seus donos. Se dois coringas forem extraídos juntos, vale a abertura imediata após o leilão do primeiro. Ao esgotar a masmorra, usem uma chave disponível.
 
-Se os dois coringas aparecerem na mesma incursão e forem extraídos, realiza-se o leilão do primeiro e a porta abre imediatamente. Se a masmorra terminar com chave em posse de alguém, a final é obrigatória. Se terminar sem chave obtida, todos perdem.
+Todos participam da tentativa, inclusive quem saiu da incursão anterior. Começando pelo último líder e seguindo em sentido horário, cada um pode sortear **até uma carta nova** e preparar **até duas numéricas**, novas ou guardadas. Separe um feijão por carta preparada. Escolha qual usar contra o Guardião e qual guardar para a saída. Com uma só carta, escolha em qual etapa usá-la. Sem carta em uma etapa, conte apenas o dado.
 
-Todos os jogadores ainda na partida lutam, inclusive quem saiu da incursão anterior. A final não tem líder, reforços ou artefatos. Cada jogador pode sortear até uma carta nova e escolher uma única numérica, sorteada ou guardada. Para usá-la, compromete um feijão. Sem feijão ou sem carta numérica, luta só com o dado.
+## Enfrentar o Guardião
 
-O Guardião tem força **40 + 1d6**. Cada jogador soma à própria carta o resultado de um d6. O único portador que levou a chave lança dois d6 e usa o maior. Se o total da equipe for inferior à força do Guardião, todos perdem. Se igualar ou superar, vence quem tiver a maior contribuição individual. Empate individual é decidido por d6 entre os empatados. Esta condição individual está aprovada para uso e continua em avaliação de design.
+Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou artefatos.
 
-## Variante em teste — A Travessia
+**Derrota:** se a soma do grupo ficar abaixo da força do Guardião, descartem as cartas de ataque e **todas as cartas reservadas para a saída**. A tentativa termina aqui. As cartas que ficaram fora da raid continuam guardadas.
 
-Para testar a nova condição de vitória, use três chaves, gaste uma por tentativa e prepare até duas cartas por jogador. Nesta variante, o Guardião tem força **38 + 1d6**. Na derrota, todos descartam as cartas de ataque e todas as cartas reservadas para a saída. Na vitória, descartam as cartas de ataque, mantêm as reservadas para a travessia e revelam uma carta de saída comum. Se o baralho preto estiver vazio, embaralhem as cartas comuns do descarte preto e revelem a primeira como saída. Na saída, qualquer monstro de 2 a 10 soma seu valor a um único d6, rolado uma vez para toda a mesa. Começando por quem abriu a porta, cada jogador tenta atravessar com a carta reservada e um d6. O primeiro a igualar ou superar a força vence. Uma especial ou coringa dá vitória imediata ao portador que abriu. Uma tentativa fracassada permite nova incursão enquanto houver chave disponível ou por encontrar. [Manual de mesa da Travessia, com a sequência completa](manual-travessia.md).
+**Vitória:** se o grupo igualar ou superar a força do Guardião, descartem as cartas de ataque e mantenham as reservadas para a travessia. Revelem a saída.
+
+## Atravessar a saída
+
+Virem **uma só carta preta** para a mesa inteira. Se o baralho preto estiver vazio, embaralhem as cartas comuns do descarte preto e revelem a primeira como saída. A, J, Q, K ou coringa indicam caminho livre: quem abriu a porta vence imediatamente.
+
+Se sair um **monstro**, rolem por ele **uma única vez**. Na saída, todo monstro de 2 a 10 soma o valor da carta a **um único dado**. Deixem o resultado à vista.
+
+Quem abriu a porta tenta primeiro. Soma **sua carta reservada + um dado**, ou lança só o dado se estiver sem reserva. Se igualar ou superar a força do monstro, atravessa e vence a partida. Se falhar, o próximo em sentido horário tenta contra a mesma força. Cada jogador tem uma tentativa. Na saída, até o portador lança só um dado.
+
+**Exemplo de mesa.** Você abre a porta com um 9 e um 5. Usa o 9 para ajudar o grupo a vencer o Guardião e guarda o 5. Na saída aparece um monstro 7 que tira 3: a força é 10. Seu dado cai em 4. Com 5 + 4, você fica em 9. A próxima jogadora guardou um 8 e tira 2. Com 10, ela atravessa e vence.
+
+**Se a tentativa fracassar**, seja no Guardião ou na saída, a chave usada e as cartas gastas são descartadas. Se houver outra chave em mãos ou ainda por encontrar, a partida continua. Cada nova tentativa exige derrotar o Guardião novamente. Quando nenhuma chave puder abrir outra tentativa, todos perdem.
 
 ## Questões ainda em avaliação
 

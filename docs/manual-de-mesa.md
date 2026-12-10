@@ -1,16 +1,14 @@
-# Masmorras e Diplomatas — Manual de mesa da versão-base
+# Masmorras e Diplomatas — Manual de mesa
 
-Para jogar com três chaves e uma carta de saída, usem o [manual da Travessia](manual-travessia.md).
-
-**Para começar a explicação:** “Vamos explorar uma masmorra juntos. A cada incursão elegemos um líder: ele decide até onde ir, quem enfrenta os monstros e como dividir o saque. Os coringas abrem a porta do Guardião. Se o grupo perder essa luta, todos perdem. Se vencer, só um de nós ganha.”
+**Para explicar à mesa.** “Exploramos juntos, mas só um de nós vai escapar. O líder decide até onde entrar e como dividir o saque. Um coringa abre a porta do Guardião. Para vencer, precisamos derrubá-lo juntos e depois alguém precisa atravessar primeiro.”
 
 ## 1. Montem a mesa
 
-Quatro jogadores, dez feijões para cada um. Deixem os demais no banco. Separem dados de seis faces, papel e caneta. Embaralhem dois baralhos separadamente: **vermelho**, 52 cartas dos jogadores, e **preto**, 52 cartas da masmorra mais dois coringas misturados em todo o baralho. Reservem o centro da mesa para o saque coletivo.
+Quatro jogadores, dez feijões para cada um. Deixem os demais no banco. Separem dados de seis faces, papel e caneta. Embaralhem dois baralhos separadamente: **vermelho**, 52 cartas dos jogadores, e **preto**, 52 cartas da masmorra mais três coringas (um terceiro coringa avulso pode completar o conjunto) misturados em todo o baralho. Reservem o centro da mesa para o saque coletivo.
 
 ## 2. Elejam o líder e preparem a mão
 
-Negociem e escrevam um voto cada. Vale votar em si mesmo. Misturem e abram os votos. O mais votado lidera. Nos empates, cada empatado lança um dado; vence o maior. Se necessário, os ainda empatados repetem.
+Negociem e escrevam um voto cada. Vale votar em si mesmo. Misturem e abram os votos. O mais votado lidera. Nos empates, cada empatado lança um dado. Vence o maior. Se necessário, os ainda empatados repetem.
 
 Todos começam a incursão com **duas vidas**. Para cada carta vermelha que quiser levar, nova ou guardada, coloque **um feijão à sua frente**. Ele permanece em risco mesmo depois de usar a carta. Você pode levar feijões extras ou entrar sem cartas. O que ficar fora está protegido. O tamanho da mão é público, o conteúdo é secreto. Vocês podem blefar, fazer promessas e doar feijões.
 
@@ -46,18 +44,34 @@ Se o líder fugir, perder as duas vidas ou sofrer Motim, os presentes elegem out
 
 ## 6. Extraiam e dividam
 
-Quem chega ao fim da fila recolhe os próprios feijões e guarda as cartas não usadas. O líder reparte o saque como quiser entre quem completou a incursão, inclusive ficando com tudo. Um único sobrevivente recebe tudo. Se ninguém completar, reembaralhem todas as cartas pretas daquela incursão com a masmorra restante. Em incursões bem-sucedidas, continuem de onde o baralho parou. Cartas vermelhas usadas ou perdidas vão para o descarte; reembaralhem-no quando acabar a pilha de compra.
+Quem permanece até resolver a última carta revelada recolhe os próprios feijões e guarda as cartas não usadas. O líder reparte o saque como quiser entre quem completou a incursão, inclusive ficando com tudo. Um único sobrevivente recebe tudo. Se ninguém completar, reembaralhem todas as cartas pretas daquela incursão com a masmorra restante. Em incursões bem-sucedidas, continuem de onde o baralho parou. Cartas vermelhas usadas ou perdidas vão para o descarte. Reembaralhem-no quando acabar a pilha de compra.
 
 **Saiu coringa?** Depois da divisão, quem completou e ainda não tem chave pode disputá-lo. Negociem, escondam um lance cada e revelem juntos. Zero vale. **Todos pagam seu lance ao banco.** O maior leva a chave e a deixa visível. Desempatem no dado. Sobrevivente único elegível recebe a chave diretamente. Coringa não extraído volta ao baralho restante, que é reembaralhado.
 
-## 7. Abram a porta e enfrentem o Guardião
+## 7. Usem uma chave e preparem duas cartas
 
-O primeiro portador pode abrir a porta ou esperar outra incursão. Quem obtiver a segunda chave já decide se quer abrir. A preparação começa pelo último líder e segue em sentido horário. Se os dois portadores quiserem abrir, cada um lança um dado. O maior leva a chave. **Só uma chave entra.** Se os dois coringas forem extraídos juntos, leiloem o primeiro e abram a porta imediatamente. Se a masmorra acabar, uma chave já obtida obriga a abertura. Sem chave, todos perdem.
+Quem possui um coringa pode esperar outra incursão ou gastá-lo para abrir a porta. Se vários portadores quiserem abrir ao mesmo tempo, cada um lança um dado. Quem tirar o maior abre e gasta sua chave. As demais continuam com seus donos. Se dois coringas forem extraídos juntos, vale a abertura imediata após o leilão do primeiro. Ao esgotar a masmorra, usem uma chave disponível.
 
-Todos lutam, inclusive quem saiu da incursão anterior. Na final não há líder, reforços ou artefatos. Cada jogador pode sortear até uma carta nova e escolher **uma numérica**, nova ou guardada, comprometendo um feijão. Sem feijão ou sem numérica, luta só com o dado.
+Todos participam da tentativa, inclusive quem saiu da incursão anterior. Começando pelo último líder e seguindo em sentido horário, cada um pode sortear **até uma carta nova** e preparar **até duas numéricas**, novas ou guardadas. Separe um feijão por carta preparada. Escolha qual usar contra o Guardião e qual guardar para a saída. Com uma só carta, escolha em qual etapa usá-la. Sem carta em uma etapa, conte apenas o dado.
 
-- **Guardião:** 40 + um dado.
-- **Cada jogador:** valor da carta + um dado. Quem levou a chave lança dois dados e usa o maior.
-- **Resultado:** somem as contribuições. Abaixo do Guardião, todos perdem. Igualando ou superando, vence quem fez a maior contribuição individual. Empatados decidem no dado.
+## 8. Derrotem o Guardião juntos
+
+Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou artefatos.
+
+**Derrota:** se a soma do grupo ficar abaixo da força do Guardião, descartem as cartas de ataque e **todas as cartas reservadas para a saída**. A tentativa termina aqui. As cartas que ficaram fora da raid continuam guardadas.
+
+**Vitória:** se o grupo igualar ou superar a força do Guardião, descartem as cartas de ataque e mantenham as reservadas para a travessia. Revelem a saída.
+
+## 9. Atravessem a saída
+
+Virem **uma só carta preta** para a mesa inteira. Se o baralho preto estiver vazio, embaralhem as cartas comuns do descarte preto e revelem a primeira como saída. A, J, Q, K ou coringa indicam caminho livre: quem abriu a porta vence imediatamente.
+
+Se sair um **monstro**, rolem por ele **uma única vez**. Na saída, todo monstro de 2 a 10 soma o valor da carta a **um único dado**. Deixem o resultado à vista.
+
+Quem abriu a porta tenta primeiro. Soma **sua carta reservada + um dado**, ou lança só o dado se estiver sem reserva. Se igualar ou superar a força do monstro, atravessa e vence a partida. Se falhar, o próximo em sentido horário tenta contra a mesma força. Cada jogador tem uma tentativa. Na saída, até o portador lança só um dado.
+
+**Exemplo de mesa.** Você abre a porta com um 9 e um 5. Usa o 9 para ajudar o grupo a vencer o Guardião e guarda o 5. Na saída aparece um monstro 7 que tira 3: a força é 10. Seu dado cai em 4. Com 5 + 4, você fica em 9. A próxima jogadora guardou um 8 e tira 2. Com 10, ela atravessa e vence.
+
+**Se a tentativa fracassar**, seja no Guardião ou na saída, a chave usada e as cartas gastas são descartadas. Se houver outra chave em mãos ou ainda por encontrar, a partida continua. Cada nova tentativa exige derrotar o Guardião novamente. Quando nenhuma chave puder abrir outra tentativa, todos perdem.
 
 [Consultar as regras completas](regras-atuais.md)

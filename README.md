@@ -4,12 +4,9 @@ Quatro rivais elegem um líder e exploram uma masmorra revelada duas cartas por 
 
 ## Para jogar
 
-Reúnam quatro jogadores, dois baralhos distinguíveis, dados de seis faces, feijões, papel e caneta. Cada jogador começa com dez feijões. Escolham o manual antes de embaralhar os coringas no baralho da masmorra.
+Reúnam quatro jogadores, dois baralhos distinguíveis, dados de seis faces, feijões, papel e caneta. Cada jogador começa com dez feijões. Embaralhem três coringas entre as 52 cartas da masmorra. Cada coringa é uma chave para enfrentar o Guardião.
 
-| Manual | Chaves | Como termina a partida |
-|---|---|---|
-| [A Travessia — variante em teste](docs/manual-travessia.md) | 3 | Cada tentativa consome uma chave. Vencido o Guardião de 38 + 1d6, a carta de saída decide a travessia. Se as tentativas se esgotarem sem vencedor, todos perdem. |
-| [Manual de mesa — versão-base](docs/manual-de-mesa.md) | 2 | Há um confronto final com o Guardião de 40 + 1d6. Se o grupo vencer, ganha quem mais contribuiu nessa luta. Se perder, todos perdem. |
+**Comecem pelo [manual de mesa](docs/manual-de-mesa.md).** Cada tentativa consome uma chave. Se o grupo vencer o Guardião, a carta de saída decide quem atravessa. Se as tentativas se esgotarem sem vencedor, todos perdem.
 
 Para consultar eleições, cartas especiais, leilões e exceções durante a partida, usem as [regras consolidadas](docs/regras-atuais.md).
 
