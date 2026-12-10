@@ -86,4 +86,4 @@ Quem abriu a porta tenta primeiro. Soma **sua carta reservada + um dado**, ou la
 
 ## Histórico
 
-[Regras anteriores, de 19 de novembro](https://github.com/DeMiranda21/Extra_Carta/blob/2f9aa622911efa60a1edee9710192095322d64bb/docs/regras-atuais.md) · [Registro de 13 de novembro](estado-do-projeto-2026-11-13.md) · [Registro de 16 de novembro](estado-do-projeto-2026-11-16.md)
+[Regras anteriores, de 19 de novembro](https://github.com/DeMiranda21/Masmorras_e_Diplomatas/blob/2f9aa622911efa60a1edee9710192095322d64bb/docs/regras-atuais.md) · [Registro de 13 de novembro](estado-do-projeto-2026-11-13.md) · [Registro de 16 de novembro](estado-do-projeto-2026-11-16.md)
