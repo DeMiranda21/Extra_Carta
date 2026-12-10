@@ -35,10 +35,10 @@ Quando o líder parar, **resolvam tudo na ordem em que saiu**. Só depois vem a 
 
 | Carta | Vermelha — jogada da mão e descartada | Preta — resolvida na masmorra |
 |---|---|---|
-| **A** | **Reeleição.** Antes da votação, mantém o líder por mais uma incursão. Na seguinte, a votação é obrigatória. | **Tesouro.** Acrescente dois ao saque e descarte o A. Com o feijão da revelação, vale três. |
-| **J** | **Fuga.** Durante a exploração ou entre combates, saia com seus feijões, prêmios e cartas restantes. Você abre mão da divisão, dos artefatos e do leilão. | **Altar.** Alguém pode pagar um feijão próprio. Se ninguém pagar, retire dois do saque. |
-| **Q** | **Autoridade.** Antes da escolha das cartas, obrigue outro jogador a lutar além do designado. | **Silêncio.** A conversa para pelo resto da incursão. As cartas continuam valendo. |
-| **K** | **Motim.** Durante a exploração ou entre combates, destitua o líder. Ele vota, mas não concorre nessa eleição. Cabe um Motim por incursão, inclusive após Reeleição. | **Artefato.** Na extração, o líder o entrega a um sobrevivente. Guarde para repetir um dado de combate. Repita o dado do monstro antes dos reforços, ou um reforço antes do resultado. Vale a nova rolagem. Descarte após usar. |
+| **A** | **Voto de Confiança.** Antes da votação ordinária, outro jogador pode descartar o Ás para manter o líder por mais uma incursão. Na seguinte, a votação é obrigatória. | **Tesouro.** Acrescente dois ao saque e descarte o A. Com o feijão da revelação, vale três. |
+| **J** | **Fuga.** Durante a exploração ou entre combates, saia com seus feijões, prêmios e cartas restantes. Você abre mão da divisão, dos Oráculos e do leilão. | **Altar.** Alguém pode pagar um feijão próprio. Se ninguém pagar, retire dois do saque. |
+| **Q** | **Salvo-Conduto.** Quando o líder designar o combatente, descarte esta carta para dispensar outro jogador que tenha sido designado. O líder escolhe outra pessoa elegível. Só pode ser usada se houver substituto. | **Patrulha.** Vocês ouvem passos. Pelo resto da incursão, comuniquem-se apenas por gestos. As cartas continuam valendo. Outra Patrulha mantém o mesmo efeito. |
+| **K** | **Motim.** Durante a exploração ou entre combates, destitua o líder. Ele vota, mas não concorre nessa eleição. Cabe um Motim por incursão, inclusive após Voto de Confiança. | **Oráculo.** Na extração, o líder entrega a carta a um sobrevivente. Durante a exploração, antes de o líder decidir se revela outro par, o dono pode descartá-la para olhar em segredo as duas próximas cartas pretas (ou a única restante). Devolva-as na mesma ordem. O dono decide o que contar. |
 
 Se o líder fugir, perder as duas vidas ou sofrer Motim, os presentes elegem outro apontando simultaneamente. O sucessor herda os dados restantes.
 
@@ -56,7 +56,7 @@ Todos participam da tentativa, inclusive quem saiu da incursão anterior. Começ
 
 ## 8. Derrotem o Guardião juntos
 
-Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou artefatos.
+Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou Oráculos.
 
 **Derrota:** se a soma do grupo ficar abaixo da força do Guardião, descartem as cartas de ataque e **todas as cartas reservadas para a saída**. A tentativa termina aqui. As cartas que ficaram fora da raid continuam guardadas.
 

@@ -28,7 +28,7 @@ Separe um feijão de saque por carta revelada. Ajuste o monte pelos resultados d
 4. Conhecendo a força inimiga, o líder decide a quem conceder os dados de reforço restantes. Pode dar vários ao mesmo combatente ou a si mesmo. Lancem os reforços concedidos de uma só vez.
 5. Se cartas e reforços igualarem ou superarem o monstro, o grupo vence. Pode-se lutar só com dados. Se perder, cada participante perde uma vida e o saque coletivo perde dois feijões. Não há revanche. Quem ficou fora do combate conserva as vidas.
 
-A cada vitória contra um monstro da incursão normal, o banco paga imediatamente **um feijão apenas ao combatente designado pelo líder**, independentemente de sua contribuição. O prêmio fica com os feijões que ele leva na incursão. Ele o conserva ao extrair ou fugir e o perde se for eliminado antes de sair. Esse pagamento é adicional ao saque coletivo. Ajudantes voluntários e participantes obrigados por Autoridade continuam elegíveis à divisão normal se completarem a incursão.
+A cada vitória contra um monstro da incursão normal, o banco paga imediatamente **um feijão apenas ao combatente designado pelo líder**, independentemente de sua contribuição. O prêmio fica com os feijões que ele leva na incursão. Ele o conserva ao extrair ou fugir e o perde se for eliminado antes de sair. Esse pagamento é adicional ao saque coletivo. Ajudantes voluntários continuam elegíveis à divisão normal se completarem a incursão.
 
 Na segunda vida perdida, o jogador sai da incursão, perde as cartas e os feijões que ainda levava e deixa de participar do saque. Volta à próxima incursão com duas vidas, mesmo sem patrimônio. Cartas vermelhas perdidas ou gastas retornam ao ciclo de compra pelo descarte. Quando acabar a pilha de compra, embaralhe o descarte.
 
@@ -38,16 +38,16 @@ Cada carta vermelha é ativada individualmente e consumida no uso.
 
 | Carta | Vermelha — jogadores | Preta — masmorra |
 |---|---|---|
-| A | **Reeleição.** Antes da votação ordinária, qualquer jogador pode manter o líder por mais uma incursão. Após isso, a próxima eleição ordinária é obrigatória. | **Tesouro.** Acrescenta imediatamente dois feijões ao saque, além do feijão-base dessa carta. Depois de resolver o efeito, descarte o A. |
-| J | **Fuga.** Durante a exploração ou entre combates, o jogador pode sair com seus feijões e cartas restantes. Abre mão do saque, dos artefatos e do leilão daquela incursão. | **Altar.** Qualquer jogador pode oferecer um feijão próprio. Se ninguém pagar, retire dois do saque. |
-| Q | **Autoridade.** Antes de comprometer as cartas, obriga outro jogador presente a participar do próximo combate além do designado pelo líder. O alvo escolhe suas cartas normalmente. | **Silêncio.** A partir da resolução desta carta, os jogadores ficam sem conversar pelo resto da incursão. As cartas e decisões de jogo continuam permitidas. Outro Silêncio mantém o mesmo efeito. |
-| K | **Motim.** Durante a exploração ou entre combates, destitui o líder e provoca eleição aberta imediata. Cabe um Motim por incursão, inclusive nas iniciadas por Reeleição. O destituído vota, mas não concorre naquela eleição. | **Artefato.** O líder entrega a um sobrevivente após a extração. Pode ser guardado para repetir um dado de combate após ver o resultado. Repita o dado do monstro antes da concessão de reforços ou um reforço antes da apuração. Vale a nova rolagem. Descarte após o uso. |
+| A | **Voto de Confiança.** Antes da votação ordinária, outro jogador pode descartar o Ás para manter o líder por mais uma incursão. Na seguinte, a votação é obrigatória. | **Tesouro.** Acrescenta imediatamente dois feijões ao saque, além do feijão-base dessa carta. Depois de resolver o efeito, descarte o A. |
+| J | **Fuga.** Durante a exploração ou entre combates, o jogador pode sair com seus feijões e cartas restantes. Abre mão do saque, dos Oráculos e do leilão daquela incursão. | **Altar.** Qualquer jogador pode oferecer um feijão próprio. Se ninguém pagar, retire dois do saque. |
+| Q | **Salvo-Conduto.** Quando o líder designar o combatente, descarte esta carta para dispensar outro jogador que tenha sido designado. O líder escolhe outra pessoa elegível. Só pode ser usada se houver substituto. | **Patrulha.** Vocês ouvem passos. Pelo resto da incursão, comuniquem-se apenas por gestos. As cartas continuam valendo. Outra Patrulha mantém o mesmo efeito. |
+| K | **Motim.** Durante a exploração ou entre combates, destitui o líder e provoca eleição aberta imediata. Cabe um Motim por incursão, inclusive nas iniciadas por Voto de Confiança. O destituído vota, mas não concorre naquela eleição. | **Oráculo.** Na extração, o líder entrega a carta a um sobrevivente. Durante a exploração, antes de o líder decidir se revela outro par, o dono pode descartá-la para olhar em segredo as duas próximas cartas pretas (ou a única restante). Devolva-as na mesma ordem. O dono decide o que contar. |
 
 Quando o líder foge, sai por perda das vidas ou sofre Motim, os presentes elegem outro por votação aberta e simultânea. O sucessor herda os reforços disponíveis. Não se reinicia a incursão.
 
 ## Extrair e leiloar
 
-Os sobreviventes extraem após resolver a fila, mesmo que tenham perdido combates. Recuperam os feijões restantes e guardam as cartas não usadas. Para levar essas cartas na próxima incursão, cada uma volta a exigir um feijão. O líder divide o saque livremente entre os que completaram, podendo ficar com tudo, e atribui os artefatos. Um sobrevivente único recebe tudo. Se ninguém completar a incursão, não há distribuição do saque coletivo. Reúna **todas as cartas pretas da incursão fracassada**, inclusive as já resolvidas, e reembaralhe-as com a masmorra restante antes da próxima incursão.
+Os sobreviventes extraem após resolver a fila, mesmo que tenham perdido combates. Recuperam os feijões restantes e guardam as cartas não usadas. Para levar essas cartas na próxima incursão, cada uma volta a exigir um feijão. O líder divide o saque livremente entre os que completaram, podendo ficar com tudo, e atribui os Oráculos. Um sobrevivente único recebe tudo. Se ninguém completar a incursão, não há distribuição do saque coletivo. Reúna **todas as cartas pretas da incursão fracassada**, inclusive as já resolvidas, e reembaralhe-as com a masmorra restante antes da próxima incursão.
 
 Depois da divisão, os sobreviventes elegíveis podem negociar e financiar lances. Cada um esconde seu lance, inclusive zero. Revelem juntos. Todos pagam ao banco o que ofereceram. A maior oferta leva o coringa. Empatados lançam um d6 cada e repetem entre os maiores se necessário. Não é obrigatório reservar feijão para a final. Sobrevivente único elegível recebe a chave diretamente. Cada coringa tem sua negociação. Quem já possui chave não disputa outra. O portador e sua chave ficam visíveis. Coringa não extraído retorna à masmorra restante, que é reembaralhada.
 
@@ -59,7 +59,7 @@ Todos participam da tentativa, inclusive quem saiu da incursão anterior. Começ
 
 ## Enfrentar o Guardião
 
-Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou artefatos.
+Rolem um dado de seis faces e somem 38. Essa é a força do Guardião (**38 + 1d6**). Cada jogador soma sua carta de ataque a um dado. Nesta luta, quem abriu a porta lança dois dados e usa o maior. Somem as contribuições de todos. Na raid não há líder, reforços ou Oráculos.
 
 **Derrota:** se a soma do grupo ficar abaixo da força do Guardião, descartem as cartas de ataque e **todas as cartas reservadas para a saída**. A tentativa termina aqui. As cartas que ficaram fora da raid continuam guardadas.
 
@@ -79,9 +79,11 @@ Quem abriu a porta tenta primeiro. Soma **sua carta reservada + um dado**, ou la
 
 ## Questões ainda em avaliação
 
+- Altar em revisão: cada participante esconde zero ou um feijão e todos revelam juntos. Se todos oferecerem, as ofertas vão ao banco. Se exatamente um não oferecer, ele recebe as ofertas. O resultado quando duas ou mais mãos estão vazias e a participação de quem está sem feijões ainda precisam de definição. Até lá, use o efeito da tabela.
+
 - Compra definitiva de cartas, dado adicional por dois feijões e poder de aceitar ou recusar ajuda são possibilidades de teste.
-- O destino de um Artefato de repetição previamente guardado ao perder as duas vidas segue em aberto.
-- Casos de mesa a esclarecer quando ocorrerem incluem a designação com um único jogador disponível, várias Autoridades no mesmo combate e a atribuição da segunda chave quando só seu atual portador completa a incursão.
+- O destino de um Oráculo previamente guardado ao perder as duas vidas segue em aberto.
+- Casos de mesa a esclarecer quando ocorrerem incluem a designação com um único jogador disponível e a atribuição da segunda chave quando só seu atual portador completa a incursão.
 - Para os jogadores simulados, evitar gastar Fuga quando a fila restante não tem combate. Na mesa a decisão pertence ao jogador.
 
 ## Histórico
