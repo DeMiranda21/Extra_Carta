@@ -1,6 +1,6 @@
-# Extra Carta — Estado do projeto (16/11/2026)
+# Masmorras e Diplomatas — Estado do projeto (16/11/2026)
 
-Base aprovada para primeiro teste, não regulamento definitivo. Complementa e atualiza o [registro anterior](estado-do-projeto-2026-11-13.md), preservado como histórico.
+Registro histórico da preparação do primeiro teste. Para jogar hoje, consulte as [regras consolidadas](regras-atuais.md). Complementa e atualiza o [registro anterior](estado-do-projeto-2026-11-13.md), preservado como histórico.
 
 ## Ciclo e objetivo
 - Várias incursões curtas; eleição de líder antes de cada uma, preparação, exploração, combate, extração e nova eleição.

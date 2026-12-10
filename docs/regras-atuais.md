@@ -1,6 +1,6 @@
-# Extra Carta — Regras atuais do protótipo
+# Masmorras e Diplomatas — Regras atuais do protótipo
 
-Versão consolidada após os testes de novembro de 2026. Referência de mesa para quatro jogadores.
+Versão consolidada após os testes de novembro de 2026. Referência para quatro jogadores. A preparação e o confronto final descritos no corpo do texto são os da [versão-base](manual-de-mesa.md). Para os testes com três chaves, consultem o [manual da Travessia](manual-travessia.md).
 
 ## Preparar a mesa
 
@@ -51,7 +51,7 @@ Os sobreviventes extraem após resolver a fila, mesmo que tenham perdido combate
 
 Depois da divisão, os sobreviventes elegíveis podem negociar e financiar lances. Cada um esconde seu lance, inclusive zero. Revelem juntos. Todos pagam ao banco o que ofereceram. A maior oferta leva o coringa. Empatados lançam um d6 cada e repetem entre os maiores se necessário. Não é obrigatório reservar feijão para a final. Sobrevivente único elegível recebe a chave diretamente. Cada coringa tem sua negociação. Quem já possui chave não disputa outra. O portador e sua chave ficam visíveis. Coringa não extraído retorna à masmorra restante, que é reembaralhada.
 
-## Abrir a porta e enfrentar o Guardião
+## Versão-base — Abrir a porta e enfrentar o Guardião
 
 O primeiro portador pode abrir a porta ou guardar a chave para se preparar em incursões futuras. Quem adquire a segunda chave já decide se quer abrir. A preparação ocorre em turnos, começando pelo último líder e seguindo em sentido horário. Quando apenas um portador quer abrir, ele leva o coringa. Quando ambos querem, cada um lança **um d6**. O maior resultado leva a chave. **Só um coringa entra na incursão do Guardião.**
 

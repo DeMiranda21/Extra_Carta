@@ -1,4 +1,6 @@
-# Extra Carta | Manual de mesa: A Travessia
+# Masmorras e Diplomatas — Manual de mesa de A Travessia
+
+Variante em teste. Este manual reúne a preparação, as incursões e o final da Travessia em ordem de jogo.
 
 **Para explicar à mesa.** “Exploramos juntos, mas só um de nós vai escapar. O líder decide até onde entrar e como dividir o saque. Um coringa abre a porta do Guardião. Para vencer, precisamos derrubá-lo juntos e depois alguém precisa atravessar primeiro.”
 

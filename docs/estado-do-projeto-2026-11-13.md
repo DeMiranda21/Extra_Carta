@@ -1,8 +1,8 @@
-# Extra Carta — Estado do projeto (13/11/2026)
+# Masmorras e Diplomatas — Estado do projeto (13/11/2026)
 
 **Status:** notas de design e hipóteses; ainda não existe regulamento fechado ou protótipo equilibrado.  
 **Referência:** conversa de desenvolvimento até 13/11/2026.  
-**Importante:** este documento registra a direção *mais recente*. Ideias da primeira versão que foram substituídas são mantidas como histórico, não como regras atuais.
+**Registro histórico.** As decisões abaixo refletem o projeto em 13/11/2026. Para jogar hoje, consulte as [regras consolidadas](regras-atuais.md).
 
 ## 1. Princípios mantidos
 

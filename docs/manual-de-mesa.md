@@ -1,4 +1,6 @@
-# Extra Carta | Manual de mesa
+# Masmorras e Diplomatas — Manual de mesa da versão-base
+
+Para jogar com três chaves e uma carta de saída, usem o [manual da Travessia](manual-travessia.md).
 
 **Para começar a explicação:** “Vamos explorar uma masmorra juntos. A cada incursão elegemos um líder: ele decide até onde ir, quem enfrenta os monstros e como dividir o saque. Os coringas abrem a porta do Guardião. Se o grupo perder essa luta, todos perdem. Se vencer, só um de nós ganha.”
 
